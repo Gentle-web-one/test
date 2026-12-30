@@ -1,0 +1,151 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumba AI Tech | Admin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">Lumba <span>AI</span> Tech</a>
+<nav>
+<a href="index.html">Website</a>
+<a href="library.html">Video library</a>
+</nav>
+<span class="admin-label">ADMINISTRATION</span>
+</header>
+
+<main class="wrap page">
+
+<section id="loginPanel" class="admin-box">
+<span class="eyebrow">SECURE ACCESS</span>
+<h1>Administrator login</h1>
+
+<form id="loginForm" class="form">
+<label>
+Username
+<input id="adminEmail" type="text" required autocomplete="username" placeholder="admin">
+</label>
+<label>
+Password
+<input id="adminPassword" type="password" required autocomplete="current-password">
+</label>
+<button class="btn" type="submit">Sign in</button>
+<p id="loginMessage" class="muted" aria-live="polite"></p>
+</form>
+</section>
+
+<section id="adminPanel" hidden>
+
+<div class="admin-heading">
+<div>
+<span class="eyebrow">CONTROL CENTRE</span>
+<h1>Admin dashboard</h1>
+</div>
+<button id="logoutButton" class="btn ghost">Sign out</button>
+</div>
+
+<div class="stats-grid">
+<div class="stat">
+<small>Videos</small>
+<strong id="statVideos">0</strong>
+</div>
+<div class="stat">
+<small>Total views</small>
+<strong id="statViews">0</strong>
+</div>
+<div class="stat">
+<small>Total downloads</small>
+<strong id="statDownloads">0</strong>
+</div>
+</div>
+
+<div class="admin-columns">
+
+<section class="admin-box">
+<h2>Upload a video</h2>
+<form id="uploadForm" class="form">
+
+<label>Video title
+<input id="videoTitle" required maxlength="140">
+</label>
+
+<label>Description
+<textarea id="videoDescription" rows="3"></textarea>
+</label>
+
+<label>Category
+<input id="videoCategory" required placeholder="e.g. AI Video Tutorials">
+</label>
+
+<label>Video file
+<input id="videoFile" type="file" accept="video/*" required>
+</label>
+
+<label>Thumbnail image (optional)
+<input id="videoThumbnail" type="file" accept="image/*">
+</label>
+
+<button class="btn" type="submit">Upload video</button>
+<p id="uploadMessage" class="muted" aria-live="polite"></p>
+</form>
+</section>
+
+<section class="admin-box">
+<h2>Publish announcement</h2>
+
+<form id="announcementForm" class="form">
+<label>Announcement title
+<input id="announcementTitleInput" required maxlength="120">
+</label>
+
+<label>Message
+<textarea id="announcementMessageInput" required rows="4"></textarea>
+</label>
+
+<label class="check">
+<input id="announcementActive" type="checkbox" checked>
+Show announcement on website
+</label>
+
+<button class="btn" type="submit">Publish announcement</button>
+<p id="announcementMessage" class="muted" aria-live="polite"></p>
+</form>
+
+<hr>
+
+<h2>Contact details</h2>
+<form id="settingsForm" class="form">
+
+<label>WhatsApp number (international format)
+<input id="whatsappNumber" placeholder="265…">
+</label>
+
+<label>Contact email
+<input id="contactEmail" type="email">
+</label>
+
+<label>Other contact text
+<input id="otherContact" placeholder="Phone, office hours, etc.">
+</label>
+
+<button class="btn" type="submit">Save contact details</button>
+<p id="settingsMessage" class="muted" aria-live="polite"></p>
+</form>
+</section>
+</div>
+
+<section class="admin-box">
+<h2>Manage videos</h2>
+<div id="adminVideos" class="admin-video-list">Loading…</div>
+</section>
+
+</section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

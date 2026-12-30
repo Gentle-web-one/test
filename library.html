@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumba Videos Library</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">Lumba <span>AI</span> Tech</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html#services">Services</a>
+</nav>
+<a class="btn small" href="admin.html">Admin</a>
+</header>
+
+<main class="wrap page">
+<span class="eyebrow">WATCH · LEARN · CREATE</span>
+<h1 class="page-title">Lumba Videos Library</h1>
+<p class="muted">Explore tutorials, demonstrations and creative videos from Lumba AI Tech.</p>
+
+<div class="library-tools">
+<input id="searchVideos" type="search" placeholder="Search videos...">
+<select id="categoryFilter">
+<option value="">All categories</option>
+</select>
+<select id="sortVideos">
+<option value="newest">Newest first</option>
+<option value="popular">Most viewed</option>
+</select>
+</div>
+
+<div id="libraryVideos" class="video-grid">
+<p class="muted">Loading library…</p>
+</div>
+</main>
+
+<div id="playerDock" class="player-dock" hidden>
+<div class="dock-head">
+<b id="dockTitle">Now playing</b>
+<div>
+<button id="minimizePlayer" title="Minimize">—</button>
+<button id="closePlayer" title="Close">×</button>
+</div>
+</div>
+<video id="mainPlayer" controls playsinline></video>
+<a id="downloadCurrent" class="btn small" download>Download video</a>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
